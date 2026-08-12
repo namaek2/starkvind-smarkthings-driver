@@ -1,0 +1,11 @@
+zigbeeManufacturer:
+  - id: "IKEA/STARKVIND"
+    deviceLabel: "STARKVIND Air purifier"
+    manufacturer: "IKEA of Sweden"
+    model: "STARKVIND Air purifier"
+    deviceProfileName: starkvind
+  - id: "IKEA/STARKVIND-table"
+    deviceLabel: "STARKVIND Air purifier table"
+    manufacturer: "IKEA of Sweden"
+    model: "STARKVIND Air purifier table"
+    deviceProfileName: starkvind

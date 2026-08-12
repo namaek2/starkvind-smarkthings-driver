@@ -1,0 +1,5 @@
+name: 'IKEA STARKVIND PM2.5'
+packageKey: 'ikea-starkvind-pm25'
+description: 'IKEA STARKVIND air purifier with PM2.5 / air quality sensing (cluster 0xFC7D)'
+permissions:
+  zigbee: {}

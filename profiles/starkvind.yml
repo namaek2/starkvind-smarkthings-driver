@@ -1,0 +1,33 @@
+name: starkvind
+components:
+  - id: main
+    capabilities:
+      - id: switch
+        version: 1
+      - id: fanSpeed
+        version: 1
+      - id: fineDustSensor
+        version: 1
+      - id: fineDustHealthConcern
+        version: 1
+      - id: filterStatus
+        version: 1
+      - id: refresh
+        version: 1
+    categories:
+      - name: AirPurifier
+preferences:
+  - name: "childLock"
+    title: "Child lock"
+    description: "Lock the physical controls on the device"
+    required: false
+    preferenceType: boolean
+    definition:
+      default: false
+  - name: "disableLed"
+    title: "Disable panel LED"
+    description: "Turn off the control panel light"
+    required: false
+    preferenceType: boolean
+    definition:
+      default: false
